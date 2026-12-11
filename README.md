@@ -2,6 +2,8 @@
 
 A 4-wheel differential drive robot with a 3-DOF arm and gripper, simulated in Gazebo Classic with ROS2 Humble. Built to eventually support autonomous ramp traversal and pick-and-place using reinforcement learning.
 
+This robot is the basis of my paper at [IEEE ICRM 2025](https://ieeexplore.ieee.org/document/11349105). Its successor, with Nav2, MoveIt 2 and a full autonomous fetch mission on ROS 2 Jazzy, is [COCO 2.0](https://github.com/GauthamCodes/coco-robot-jazzy-2.0).
+
 ---
 
 

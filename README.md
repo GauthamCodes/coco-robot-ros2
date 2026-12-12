@@ -193,3 +193,9 @@ python3 scripts/teach_replay.py
 
 ![Robot with Ramp](gazebo_models/docs/images/ramp_with_robot.png)
 ![Arm Control](gazebo_models/docs/images/robot_arm_control.png)
+
+---
+
+## License
+
+MIT. See [LICENSE](LICENSE).
